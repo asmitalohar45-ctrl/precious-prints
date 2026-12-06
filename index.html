@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Precious Prints | Hand, foot and paw casting in Belagavi</title>
+<link rel="icon" href="images/logo.jpeg">
+<meta name="description" content="Hand-crafted couple, baby, family and pet casting keepsakes in Belagavi, Karnataka. Book on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#81571E; --gold:#B79347; --mist:#DEDDDE; --sand:#CBB989; --taupe:#A7967D;
+  --ink:#2b1e0d; --paper:#f8f7f5;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);color:var(--deep);margin-bottom:.6rem}
+section{padding:96px 6vw}
+.wrap{max-width:1100px;margin:0 auto}
+
+/* Buttons */
+.btn{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;font-weight:500;padding:.85rem 1.8rem;border:2px solid var(--deep);border-radius:50px;font-size:1rem;cursor:pointer;font-family:var(--sans);transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:var(--ink);transform:translateY(-2px)}
+.btn.ghost{background:transparent;border-color:#fff;color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--deep)}
+
+/* Nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 6vw;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+nav.solid{background:rgba(248,247,245,.96);color:var(--ink);box-shadow:0 1px 0 var(--mist)}
+.brand{display:flex;align-items:center;gap:.7rem;font-family:var(--serif);font-size:1.7rem;font-weight:700;text-decoration:none}
+.logo{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#fff;border:2px solid var(--gold)}
+nav ul{display:flex;gap:1.6rem;list-style:none;padding:0;align-items:center}
+nav ul a{text-decoration:none;font-size:.98rem}
+nav ul a:not(.btn):hover{color:var(--gold)}
+nav .btn{padding:.55rem 1.3rem;font-size:.95rem;color:#fff}
+nav.solid .btn:hover{color:var(--ink)}
+.menu-toggle{display:none;background:none;border:0;color:inherit;font-size:1.7rem;cursor:pointer;line-height:1}
+
+/* Hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;padding:120px 6vw 80px;background:#3a2812}
+.hero-img{position:absolute;inset:0;background:url("images/home.jpeg") center/cover no-repeat,linear-gradient(135deg,#81571E,#B79347 55%,#CBB989);animation:drift 22s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(35,22,6,.78),rgba(35,22,6,.35) 70%,rgba(35,22,6,.2))}
+.veins{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.veins path{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s ease-out forwards;opacity:.85}
+.veins path:nth-child(2){animation-delay:.6s;stroke:var(--sand)}
+.veins path:nth-child(3){animation-delay:1.2s}
+.veins path:nth-child(4){animation-delay:1.8s;stroke:var(--sand)}
+.hero-copy{position:relative;z-index:2;max-width:640px}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);margin-bottom:1.2rem;animation:rise 1s .3s both}
+.hero p{font-size:1.2rem;max-width:520px;margin-bottom:2rem;animation:rise 1s .6s both}
+.hero .actions{display:flex;gap:1rem;flex-wrap:wrap;animation:rise 1s .9s both}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.1)}}
+
+/* About */
+.about{background:linear-gradient(180deg,var(--paper),var(--mist))}
+.about .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.about-img{min-height:520px;border-radius:6px;background:url("images/about.jpeg") center/cover no-repeat,linear-gradient(160deg,var(--sand),var(--taupe));box-shadow:14px 14px 0 var(--gold)}
+.about p{margin-bottom:1rem;max-width:46ch}
+
+/* Services */
+.services .head{text-align:center;margin-bottom:48px}
+.services .head p{color:#5b4a33}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{position:relative;min-height:440px;display:flex;align-items:flex-end;overflow:hidden;border-radius:6px;color:#fff;background:#4a3317}
+.card .bg{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .8s ease}
+.card:hover .bg{transform:scale(1.08)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(35,22,6,.88),rgba(35,22,6,.05) 62%)}
+.card .txt{position:relative;z-index:2;padding:28px;width:100%}
+.card h3{font-size:2rem;margin-bottom:.3rem}
+.card p{font-size:.98rem;margin-bottom:1rem;max-width:34ch}
+.card .btn{padding:.55rem 1.3rem;font-size:.92rem;background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.card .btn:hover{background:#fff;border-color:#fff}
+.bg.couple{background-image:url("images/couple.jpeg"),linear-gradient(150deg,#B79347,#81571E)}
+.bg.baby{background-image:url("images/baby.jpeg"),linear-gradient(150deg,#CBB989,#A7967D)}
+.bg.family{background-image:url("images/family.jpeg"),linear-gradient(150deg,#A7967D,#81571E)}
+.bg.pet{background-image:url("images/pet.jpeg"),linear-gradient(150deg,#81571E,#CBB989)}
+
+/* How it works */
+.how{background:var(--deep);color:#fff;text-align:center}
+.how h2{color:#fff}
+.steps{display:flex;justify-content:center;align-items:flex-start;gap:0;margin-top:48px;flex-wrap:wrap}
+.step{max-width:300px;padding:0 24px}
+.num{width:64px;height:64px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font-family:var(--serif);font-size:2rem;font-weight:700;background:var(--gold);color:var(--ink)}
+.step h3{font-size:1.7rem;margin-bottom:.4rem}
+.link{width:120px;height:2px;margin-top:31px;background:var(--sand);transform:scaleX(0);transform-origin:left;transition:transform 1s .5s}
+.steps.in .link{transform:scaleX(1)}
+
+/* Book */
+.book .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.book p{max-width:40ch;margin-bottom:1rem}
+.place{font-family:var(--serif);font-size:1.4rem;color:var(--deep)}
+form{background:#fff;padding:32px;border-radius:6px;border:1px solid var(--mist);box-shadow:0 18px 40px rgba(129,87,30,.12)}
+label{display:block;font-weight:500;margin-bottom:.3rem;font-size:.95rem}
+input,select,textarea{width:100%;font:inherit;padding:.7rem .9rem;border:1px solid var(--taupe);border-radius:4px;background:var(--paper);margin-bottom:1.1rem;color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+form .btn{width:100%}
+.note{font-size:.9rem;color:#5b4a33;margin-top:.8rem}
+
+footer{background:var(--ink);color:var(--mist);text-align:center;padding:36px 6vw;font-size:.95rem}
+footer strong{font-family:var(--serif);font-size:1.4rem;color:var(--sand)}
+
+/* Floating button */
+.float{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:.5rem;background:var(--deep);color:#fff;text-decoration:none;padding:.8rem 1.3rem;border-radius:50px;font-weight:500;box-shadow:0 8px 24px rgba(0,0,0,.25);animation:pulse 2.6s infinite}
+.float:hover{background:var(--gold);color:var(--ink)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(183,147,71,.7),0 8px 24px rgba(0,0,0,.25)}70%{box-shadow:0 0 0 16px rgba(183,147,71,0),0 8px 24px rgba(0,0,0,.25)}100%{box-shadow:0 0 0 0 rgba(183,147,71,0),0 8px 24px rgba(0,0,0,.25)}}
+
+/* Scroll reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  section{padding:72px 6vw}
+  .about .wrap,.book .wrap{grid-template-columns:1fr;gap:40px}
+  .about-img{min-height:340px;box-shadow:10px 10px 0 var(--gold)}
+  .grid{grid-template-columns:1fr}
+  .card{min-height:380px}
+  .link{width:2px;height:48px;margin:0 auto;transform:scaleY(0);transform-origin:top}
+  .steps.in .link{transform:scaleY(1)}
+  .steps{flex-direction:column;align-items:center}
+  .menu-toggle{display:block}
+  nav ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:1rem;padding:1.4rem;background:rgba(248,247,245,.98);color:var(--ink);display:none}
+  nav ul.open{display:flex}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .veins path{stroke-dashoffset:0}
+  .reveal{opacity:1;transform:none}
+  .link{transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a class="brand" href="#home">
+    <img class="logo" src="images/logo.jpeg" alt="Precious Prints logo">
+    <span>Precious Prints</span>
+  </a>
+  <button class="menu-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <ul id="menu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About us</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#how">How it works</a></li>
+    <li><a class="btn wa" href="#book">Contact Now</a></li>
+  </ul>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-img" role="img" aria-label="A finished hand cast"></div>
+  <svg class="veins" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+    <path pathLength="1" d="M-20 120 C150 160 230 60 380 140 S600 230 700 150 S900 60 1020 130"/>
+    <path pathLength="1" d="M60 620 C140 480 260 520 330 400 S480 340 560 420"/>
+    <path pathLength="1" d="M560 420 C640 330 700 420 790 330 S940 280 1020 340"/>
+    <path pathLength="1" d="M700 150 C720 250 640 300 700 400 S780 520 740 620"/>
+  </svg>
+  <div class="hero-copy">
+    <h1>Every little moment, kept forever</h1>
+    <p>Hand-crafted hand, foot and paw casts for couples, babies, families and pets in Belagavi.</p>
+    <div class="actions">
+      <a class="btn wa" href="#book">Contact Now</a>
+      <a class="btn ghost" href="#services">See our services</a>
+    </div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="about-img reveal" role="img" aria-label="Our hand casting work"></div>
+    <div class="reveal">
+      <h2>Our story</h2>
+      <p>It all began with a mother wanting to preserve the little moments that pass too quickly.</p>
+      <p>Inspired by the tiny hands of her child, she created her first hand cast as a keepsake.</p>
+      <p>Soon, she realized every family deserved a way to hold their precious memories forever.</p>
+      <p>That beautiful thought blossomed into a business, turning fleeting moments into timeless treasures.</p>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2>Our services</h2>
+      <p>Choose a casting and book it on WhatsApp.</p>
+    </div>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="bg couple" role="img" aria-label="Couple hand casting"></div>
+        <div class="txt">
+          <h3>Couple Casting</h3>
+          <p>Preserve your love and togetherness in a timeless hand-crafted keepsake.</p>
+          <a class="btn wa" data-service="Couple Casting" href="#book">Book now</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="bg baby" role="img" aria-label="Baby hand and foot casting"></div>
+        <div class="txt">
+          <h3>Baby Casting</h3>
+          <p>Capture your little one’s tiny hands and feet before they grow.</p>
+          <a class="btn wa" data-service="Baby Casting" href="#book">Book now</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="bg family" role="img" aria-label="Family hand casting"></div>
+        <div class="txt">
+          <h3>Family Casting</h3>
+          <p>Celebrate your family’s bond with a beautiful sculpted memory.</p>
+          <a class="btn wa" data-service="Family Casting" href="#book">Book now</a>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="bg pet" role="img" aria-label="Pet paw casting"></div>
+        <div class="txt">
+          <h3>Pet Casting</h3>
+          <p>Keep a lasting impression of your beloved furry companion.</p>
+          <a class="btn wa" data-service="Pet Casting" href="#book">Book now</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2 class="reveal">How it works</h2>
+    <div class="steps reveal" id="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Book now</h3>
+        <p>Tap Contact Now or fill in the form and send it on WhatsApp.</p>
+      </div>
+      <div class="link" aria-hidden="true"></div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>We will contact you back</h3>
+        <p>We reply on WhatsApp to confirm your casting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Book your casting</h2>
+      <p>Fill in the form and press the button. WhatsApp opens with your details ready to send, and we will contact you back.</p>
+      <p class="place">Belagavi, Karnataka</p>
+    </div>
+    <form id="bookingForm" class="reveal">
+      <label for="name">Your name</label>
+      <input id="name" type="text" required autocomplete="name">
+      <label for="service">Service</label>
+      <select id="service" required>
+        <option value="">Choose a service</option>
+        <option>Couple Casting</option>
+        <option>Baby Casting</option>
+        <option>Family Casting</option>
+        <option>Pet Casting</option>
+      </select>
+      <label for="date">Preferred date</label>
+      <input id="date" type="date">
+      <label for="msg">Message (optional)</label>
+      <textarea id="msg"></textarea>
+      <button class="btn" type="submit">Book on WhatsApp</button>
+      <p class="note">You will be taken to WhatsApp to send your request.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <strong>Precious Prints</strong><br>
+  Belagavi, Karnataka<br>
+  &copy; <span id="year">2026</span> Precious Prints. All rights reserved.
+</footer>
+
+<a class="float wa" id="floatBtn" href="#book" aria-label="Contact Now on WhatsApp">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>
+  Contact Now
+</a>
+
+<script>
+const WA_NUMBER = "918217485211"; // +91 8217485211
+const waLink = text => "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+
+// All "Contact Now" buttons open WhatsApp directly
+document.querySelectorAll(".wa").forEach(a => {
+  const service = a.dataset.service;
+  const msg = service
+    ? "Hi! I would like to book " + service + "."
+    : "Hi! I would like to book a casting session.";
+  a.href = waLink(msg);
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+
+// Booking form builds a WhatsApp message
+document.getElementById("bookingForm").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  let text = "Hi! I would like to book a casting session.\n" +
+             "Name: " + v("name") + "\nService: " + v("service");
+  if (v("date")) text += "\nPreferred date: " + v("date");
+  if (v("msg"))  text += "\nMessage: " + v("msg");
+  window.open(waLink(text), "_blank", "noopener");
+});
+
+// Navbar turns solid on scroll
+const nav = document.getElementById("nav");
+const onScroll = () => nav.classList.toggle("solid", window.scrollY > 60);
+onScroll();
+window.addEventListener("scroll", onScroll, {passive:true});
+
+// Mobile menu
+const menu = document.getElementById("menu"), btn = document.getElementById("menuBtn");
+btn.addEventListener("click", () => {
+  const open = menu.classList.toggle("open");
+  btn.setAttribute("aria-expanded", open);
+});
+menu.addEventListener("click", e => { if (e.target.tagName === "A") menu.classList.remove("open"); });
+
+// Scroll reveal
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+  });
+}, {threshold:.15});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
